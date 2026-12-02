@@ -1,5 +1,24 @@
 Ez a [Folyó nevű iPhone-app](https://apps.apple.com/hu/app/id6736395120) verses melléklete.  
 
+——-
+
+Két napig nem volt chat,  
+Se hívás, csak két üzenet.  
+Két napig csak üresség,  
+Hiányoztál. Te jó ég!  
+Gondoltam, írok levelet,  
+Amit majd odaadok neked,  
+Gondolataimat összefoglalom bele,  
+Ha nem cikáznának ezerfele.  
+Ez lett, két nap üresség,  
+A kilencven százalék,  
+Ami csak egy, mert a tíznek is csak  
+Tizede az, mit leírhatsz.  
+A többi több. Nem olvasható,  
+Emojival se pótolható.  
+Chatek. Napok. Hiányok.  
+Boldog karácsonyt kívánok!
+
 ---
 
 Egy Wikipédia-oldalt köszöntöttem fel,  
