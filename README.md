@@ -1,6 +1,15 @@
 Ez a [Folyó nevű iPhone-app](https://apps.apple.com/hu/app/id6736395120) verses melléklete.  
 
-——-
+---
+
+Angyal szállt le, hírül hozta:  
+Megszületett kis Jézuska.  
+Karácsonyban ez a csoda,  
+Életünk van őáltala.  
+Minket nem fog már az átok,  
+Boldog karácsonyt kívánok!
+
+---
 
 Két napig nem volt chat,  
 Se hívás, csak két üzenet.  
